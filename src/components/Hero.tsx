@@ -79,11 +79,11 @@ function Portrait() {
         transition={{ duration: 0.4 }}
       />
       {/* photo: clipped by the circle at the bottom, free at the top so the head pops out */}
-      <div className="absolute inset-x-[4px] bottom-[4px] h-[135%] overflow-hidden rounded-b-full pointer-events-none">
+      <div className="absolute inset-x-[4px] bottom-[4px] h-[175%] overflow-hidden rounded-b-full pointer-events-none">
         <motion.img
           src="/overlay.png"
           alt="Tilak"
-          className="absolute bottom-0 left-1/2 w-[112%] max-w-none origin-bottom"
+          className="absolute bottom-0 left-[55%] w-[138%] max-w-none origin-bottom"
           initial={false}
           animate={{ x: "-50%", y: on ? "0%" : "16%", scale: on ? 1.06 : 1 }}
           transition={{ type: "spring", stiffness: 200, damping: 17 }}

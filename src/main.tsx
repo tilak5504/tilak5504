@@ -6,7 +6,7 @@ import { initTracking } from './lib/track';
 import Paused from './pages/Paused.tsx';
 
 // Set to false to bring the portfolio back.
-const SITE_PAUSED = true;
+const SITE_PAUSED = false;
 import './index.css';
 
 const Tracker = lazy(() => import('./pages/Tracker.tsx'));
